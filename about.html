@@ -750,6 +750,32 @@ ul.pts li::before{content:"✦";position:absolute;left:0;top:0;color:var(--brick
 .dz-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .dz-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:clamp(28px,4vw,44px) 0;padding:22px 26px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
 .dz-foot p{margin:0;color:var(--muted)}
+.ms-body{display:flex;flex-direction:column;gap:clamp(48px,7vw,88px)}
+.ms-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:20px;background:var(--paper);overflow:hidden}
+.ms-facts>div{padding:22px 24px;border-left:1px solid var(--line);min-width:0}
+.ms-facts>div:first-child{border-left:0}
+.ms-facts .k{display:block;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brick);margin-bottom:8px}
+.ms-facts b{display:block;font-size:18px;margin-bottom:6px}
+.ms-facts p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.ms-sec{display:flex;flex-direction:column;gap:22px}
+.ms-txt{max-width:68ch}
+.ms-txt h2{margin:8px 0 12px;font-size:clamp(28px,3.4vw,44px);line-height:1.08;text-wrap:balance}
+.ms-txt p{margin:0;color:var(--muted);line-height:1.65}
+.ms-list{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:10px;color:var(--muted);line-height:1.6}
+.ms-list b{color:var(--ink)}
+.ms-list em{font-style:normal;color:var(--brick);font-weight:600}
+.ms-shot{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.ms-shot img{display:block;width:100%;height:auto}
+.ms-tall{max-width:760px;width:100%;align-self:center}
+.ms-phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.ms-phones img{display:block;width:100%;height:auto;border-radius:26px;border:6px solid #2a221e;background:#2a221e}
+.ms-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,20px)}
+.ms-stats>div{padding:24px;border-radius:20px;background:var(--paper);border:1px solid var(--line);min-width:0}
+.ms-stats b{display:block;font-family:var(--display);font-size:clamp(30px,3.4vw,44px);line-height:1;color:var(--brick);margin-bottom:10px}
+.ms-stats p{margin:0;color:var(--muted);line-height:1.55}
+.ms-note{margin-top:16px!important;font-size:14px}
+@media (max-width:860px){.ms-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-facts>div:nth-child(3){border-left:0}.ms-facts>div:nth-child(n+3){border-top:1px solid var(--line)}.ms-phones{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-stats{grid-template-columns:1fr}}
+@media (max-width:480px){.ms-facts{grid-template-columns:1fr}.ms-facts>div{border-left:0;border-top:1px solid var(--line)}.ms-facts>div:first-child{border-top:0}}
 
 .sh-launch{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:70;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 17px;border-radius:999px;border:1.5px solid var(--deep,#3D0012);background:var(--cta,#FF99D3);color:var(--deep,#3D0012);font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 14px 40px -12px rgba(61,0,18,.45);transition:transform .2s}
 .sh-launch:hover{transform:translateY(-2px)}
@@ -1042,7 +1068,7 @@ ul.pts li::before{content:"✦";position:absolute;left:0;top:0;color:var(--brick
           </div>
         </article>
         <article class="job">
-          <div class="when">2023 — Aug 2024</div>
+          <div class="when">Apr 2023 — Aug 2024</div>
           <div>
             <h3>UI &amp; UX designer</h3>
             <div class="co">Freelance</div>
@@ -1057,7 +1083,7 @@ ul.pts li::before{content:"✦";position:absolute;left:0;top:0;color:var(--brick
           </div>
         </article>
       </div>
-      <div class="sub-head"><h3>Licences &amp; certifications</h3><a class="text-link" href="https://www.linkedin.com/in/manishasharmaa/details/certifications/" target="_blank" rel="noopener">View on LinkedIn <span class="arrow">↗</span></a></div><div class="certs"><article class="cert"><div class="cert-img cert-tile" aria-hidden="true"><span>Google</span><small>Certificate</small></div><div class="cert-body"><span class="when">Jun – Nov 2023</span><h4>Google UX Design Professional Certificate</h4><span class="org">Google · Coursera</span><div class="tags"><span class="chip">UX</span><span class="chip">UX research</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-dice-academy.webp" alt="UI/UX Design certificate from Dice Academy" loading="lazy"></div><div class="cert-body"><span class="when">Aug 2024</span><h4>UI/UX Design</h4><span class="org">Dice Academy, New Delhi</span><div class="tags"><span class="chip">UI design</span><span class="chip">Figma</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-genai-fundamentals.webp" alt="Gen AI Fundamentals certificate from TimesPro" loading="lazy"></div><div class="cert-body"><span class="when">Feb 2025</span><h4>Gen AI Fundamentals</h4><span class="org">TimesPro</span><div class="tags"><span class="chip">Vibe coding</span><span class="chip">Generative AI</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-iit-delhi.webp" alt="Executive Programme in Virtual &amp; Augmented Reality certificate from IIT Delhi" loading="lazy"></div><div class="cert-body"><span class="when">Jul 2025</span><h4>Executive Programme in Virtual &amp; Augmented Reality</h4><span class="org">IIT Delhi · Grade A</span><div class="tags"><span class="chip">AR</span><span class="chip">VR</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-genai-managers.webp" alt="Gen AI for Managers certificate from TimesPro" loading="lazy"></div><div class="cert-body"><span class="when">Jan 2026</span><h4>Gen AI for Managers</h4><span class="org">TimesPro</span><div class="tags"><span class="chip">Generative AI</span><span class="chip">AI</span></div></div></article></div>
+      <div class="sub-head"><h3>Licences &amp; certifications</h3><a class="text-link" href="https://www.linkedin.com/in/manishasharmaa/details/certifications/" target="_blank" rel="noopener">View on LinkedIn <span class="arrow">↗</span></a></div><div class="certs"><article class="cert"><div class="cert-img cert-tile" aria-hidden="true"><span>Google</span><small>Certificate</small></div><div class="cert-body"><span class="when">Jan – May 2023</span><h4>Google UX Design Professional Certificate</h4><span class="org">Google · Coursera</span><div class="tags"><span class="chip">UX</span><span class="chip">UX research</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-dice-academy.webp" alt="UI/UX Design certificate from Dice Academy" loading="lazy"></div><div class="cert-body"><span class="when">Aug 2024</span><h4>UI/UX Design</h4><span class="org">Dice Academy, New Delhi</span><div class="tags"><span class="chip">UI design</span><span class="chip">Figma</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-genai-fundamentals.webp" alt="Gen AI Fundamentals certificate from TimesPro" loading="lazy"></div><div class="cert-body"><span class="when">Feb 2025</span><h4>Gen AI Fundamentals</h4><span class="org">TimesPro</span><div class="tags"><span class="chip">Vibe coding</span><span class="chip">Generative AI</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-iit-delhi.webp" alt="Executive Programme in Virtual &amp; Augmented Reality certificate from IIT Delhi" loading="lazy"></div><div class="cert-body"><span class="when">Jul 2025</span><h4>Executive Programme in Virtual &amp; Augmented Reality</h4><span class="org">IIT Delhi · Grade A</span><div class="tags"><span class="chip">AR</span><span class="chip">VR</span></div></div></article><article class="cert"><div class="cert-img"><img src="cert-genai-managers.webp" alt="Gen AI for Managers certificate from TimesPro" loading="lazy"></div><div class="cert-body"><span class="when">Jan 2026</span><h4>Gen AI for Managers</h4><span class="org">TimesPro</span><div class="tags"><span class="chip">Generative AI</span><span class="chip">AI</span></div></div></article></div>
     </div>
   </section>
 
